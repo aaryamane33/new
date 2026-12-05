@@ -1,0 +1,8 @@
+# Total kills needed to REACH each level (cumulative).
+# Level 1 is the starting level (0 kills). Creator power is capped at level 4.
+levels: [0, 40, 90, 130, 200]
+
+# How much each kill counts toward leveling.
+kills:
+  mob: 1
+  player: 5

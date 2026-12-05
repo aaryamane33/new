@@ -1,0 +1,14 @@
+name: ElementPowers
+version: 1.0.0
+main: dev.elementpowers.PowersPlugin
+api-version: '1.21'
+description: Level-based element powers for SMP servers
+commands:
+  power:
+    description: Element power commands
+    usage: /power <info|set|reroll|kills> [player] [value]
+    aliases: [powers]
+permissions:
+  elementpowers.admin:
+    description: Set, reroll and edit player powers
+    default: op
